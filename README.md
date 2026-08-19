@@ -43,5 +43,5 @@ Sou um Desenvolvedor Full-Stack em formação, estudante de Desenvolvimento de S
 *   *Repositórios:* [Frontend](https://github.com/Carteirinha-Digital-Fatec-Itaquera/carteirinha-digital-front-end-aluno.git) | [Backend](https://github.com/Carteirinha-Digital-Fatec-Itaquera/carteirinha-digital-backend.git)
 
 ## 📫 Como me encontrar
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/seu-usuario-aqui) 
-[![E-mail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:seu_email_aqui@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)]([https://www.linkedin.com/in/seu-usuario-aqui](https://www.linkedin.com/in/jhon-deyvid-5077642b9/)) 
+[![E-mail](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jhon.d.q.mamani@gmail.com)
