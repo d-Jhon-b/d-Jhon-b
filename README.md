@@ -4,10 +4,10 @@ Sou um Desenvolvedor Full-Stack em formação, estudante de Desenvolvimento de S
 
 ## 👨‍💻 Sobre mim
 - 🎓 Estudando **Desenvolvimento de Software Multiplataforma** (FATEC Itaquera | Previsão: 2027)
-- 💼 Experiência prática desenvolvendo aplicações Full-Stack de ponta a ponta.
-- 🚀 Gosto de explorar automação e integração de sistemas (Docker, Jenkins, GitFlow).
+- 💼 Experiência prática desenvolvendo aplicações Full-Stack de ponta a ponta e aplicando metodologias ágeis.
+- 🚀 Gosto de explorar conteinerização, automação e integração de sistemas (Docker, Jenkins, GitFlow).
 - 💡 **Hobbies:** No tempo livre, desenvolvo protótipos de **IoT** (Wokwi/Tinkercad) e jogo títulos no estilo *gacha*.
-- 📚 Atualmente focado em melhorar minhas habilidades em arquitetura de software, participando de desafios na DIO e no Santander Bootcamp.
+- 📚 Atualmente focado em melhorar minhas habilidades participando de desafios na DIO e no Santander Bootcamp 2026.
 
 ## 🛠️ Tecnologias e Ferramentas
 
@@ -30,14 +30,17 @@ Sou um Desenvolvedor Full-Stack em formação, estudante de Desenvolvimento de S
 ![Jenkins](https://img.shields.io/badge/-Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
 ![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
 
-## 🏆 Projeto em Destaque
+## 🏆 Projetos em Destaque
+
+**[Projeto Integrador: Sala Fácil](https://front-end-pi-4-semestre-fq6w.vercel.app/login)**
+*   Sistema desenvolvido em equipe voltado para a gestão e facilitação do uso de salas.
+*   Implementação de autenticação integrada com o login da Microsoft.
+*   Utilização de boas práticas de versionamento de código e conteinerização.
 
 **[Carteirinha Digital da FATEC](https://carteirinha-digital-front-end-aluno-alpha.vercel.app)**
-Atuei como um dos desenvolvedores principais deste projeto. Fui responsável por:
-*   Estruturar o backend para manipulação e parsing de dados em PDF.
-*   Criar o sistema de verificação e status dos alunos.
-*   Desenvolvimento de telas e integração das APIs (FastAPI e Node).
-*   *Links dos Repositórios:* [Frontend](https://github.com/Carteirinha-Digital-Fatec-Itaquera/carteirinha-digital-front-end-aluno.git) | [Backend](https://github.com/Carteirinha-Digital-Fatec-Itaquera/carteirinha-digital-backend.git)
+*   Atuei como um dos desenvolvedores principais do sistema (Web e Mobile).
+*   Estruturação do backend para manipulação e parsing de dados em PDF.
+*   *Repositórios:* [Frontend](https://github.com/Carteirinha-Digital-Fatec-Itaquera/carteirinha-digital-front-end-aluno.git) | [Backend](https://github.com/Carteirinha-Digital-Fatec-Itaquera/carteirinha-digital-backend.git)
 
 ## 📫 Como me encontrar
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/seu-usuario-aqui) 
